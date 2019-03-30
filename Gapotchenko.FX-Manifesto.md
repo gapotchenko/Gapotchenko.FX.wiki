@@ -1,4 +1,4 @@
-Let's bring the joy of [RAD (Rapid Application Development)](What-is-RAD%3F) back to the people together.
+Let's bring the joy of [RAD (Rapid Application Development)](What-is-RAD%3F) back to the people.
 
 Project goals:
 * Long-term binary compatibility. Whatever versions of Gapotchenko.FX are in use, they always remain backwards compatible
