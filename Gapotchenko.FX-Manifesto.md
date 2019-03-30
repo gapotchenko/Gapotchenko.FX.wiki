@@ -1,3 +1,6 @@
+Let's bring the joy of RAD back to the people together.
+
+Project goals:
 * Long-term binary compatibility
 * Long-term source compatibility
 * Incremental changes over destructive ones
