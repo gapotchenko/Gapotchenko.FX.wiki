@@ -5,6 +5,7 @@ Project goals:
 * Long-term source compatibility
 * Incremental changes over destructive ones
 * Well-thought canonical primitives (preferably in normalized functional form) that are joyful to use
+* Full documentation with examples and tutorials
 
 Philosophy:
 * Immediate benefit to all living beings reducing their everyday pains and hardships
