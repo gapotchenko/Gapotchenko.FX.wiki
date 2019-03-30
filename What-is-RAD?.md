@@ -1,6 +1,4 @@
-RAD is a term formed by an abbreviation of **R**apid **A**pplication **D**evelopment.
-
-RAD meant a lot of things throughout the time, but the whole concept boils down to following:
+RAD is a term formed by an abbreviation of **R**apid **A**pplication **D**evelopment. It meant a lot of things throughout the time, but the whole concept boils down to following:
 
 1. A RAD authoring system is supplied with a set of _ready-to-use_ tools
 2. Those RAD tools are then used by a user of the RAD authoring system to **develop** applications
