@@ -2,7 +2,7 @@ Gapotchenko.FX aims to bring the joy of [RAD (Rapid Application Development)](Wh
 
 Project goals:
 * Long-term binary compatibility. Whatever versions of Gapotchenko.FX are in use, they always remain backwards compatible
-* Long-term source compatibility (we aim for an infinite-term compatibility)
+* Long-term compatibility at the source code level
 * Incremental changes over destructive ones
 * Well-thought canonical primitives (preferably in normalized functional form) that are joyful to use
 
