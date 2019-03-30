@@ -1,4 +1,4 @@
-RAD is a term that is formed by an abbreviation of **R**apid **A**pplication **D**evelopment.
+RAD is a term formed by an abbreviation of **R**apid **A**pplication **D**evelopment.
 
 RAD meant a lot of things throughout the time, but the whole concept boils down to following:
 
