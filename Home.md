@@ -1,3 +1,4 @@
 Welcome to the Gapotchenko.FX wiki:
 
-* [Project Manifesto](https://github.com/gapotchenko/Gapotchenko.FX/wiki/Gapotchenko.FX-Manifesto)
+* [What is RAD?](What-is-RAD%3F)
+* [Project Manifesto](Gapotchenko.FX-Manifesto)
