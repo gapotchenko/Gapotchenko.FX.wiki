@@ -10,4 +10,4 @@ RAD meant a lot of things throughout the time, but the whole concept boils down 
 Now this is the important point.
 When a developer solely concentrates on a real task at hand,
 he easily reaches a **state of flow**.
-This is the point where thoughts and tools are working synchronously delivering the most productive results.
+This is the point where thoughts and tools are working synchronously delivering the most productive outcome.
