@@ -8,6 +8,6 @@ RAD meant a lot of things throughout the time, but the whole concept boils down 
 4. Instead of a tedious fights with basic stuff and boilerplate code, a developer can now _solely_ concentrate on a **value** his application brings
 
 Now this is the important point.
-When a developer solely concentrates on a real task at hand,
+When a developer solely concentrates on a real _valuable_ task at hand,
 he easily reaches a [**state of flow**](https://en.wikipedia.org/wiki/Flow_(psychology)).
 This is the point where thoughts and tools tend to work synchronously delivering the most productive outcome.
