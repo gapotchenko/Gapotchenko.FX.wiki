@@ -10,4 +10,5 @@ Philosophy:
 * Immediate benefit for all living beings by reducing their everyday pains and hardships
 * Moving the needle of a progress in positive direction by providing the solid and stable basis
 
-The last but not least: your feedback, suggestions and contributions are [always welcome](../issues).
+The last but not least:
+* Your feedback, suggestions and contributions are [always welcome](../issues)
