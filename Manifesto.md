@@ -11,4 +11,4 @@ Philosophy:
 * Moving the needle of a progress in positive direction by providing the solid and stable basis
 
 The last but not least:
-* Your feedback, suggestions and contributions are [always welcome](../../issues)
+* Your feedback, suggestions and contributions are [always welcome](../issues)
