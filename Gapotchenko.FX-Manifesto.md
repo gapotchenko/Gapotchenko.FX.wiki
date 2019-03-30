@@ -1,5 +1,3 @@
-# Gapotchenko.FX Manifesto
-
 * Long-term binary compatibility
 * Long-term source compatibility
 * Incremental changes over destructive ones
