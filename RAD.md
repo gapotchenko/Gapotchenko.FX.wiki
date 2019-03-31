@@ -8,4 +8,4 @@ RAD is a term formed by an abbreviation of **R**apid **A**pplication **D**evelop
 Now this is the important point.
 When a developer solely concentrates on a real task at hand,
 he easily reaches a [**state of flow**](https://en.wikipedia.org/wiki/Flow_(psychology)).
-This is the point where thoughts and tools are working simultaneously in sync allowing to deliver a better outcome.
+This is the point where thoughts and tools are working simultaneously in sync allowing to deliver a better outcome in less time.
