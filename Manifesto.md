@@ -5,6 +5,7 @@ Project goals:
 * Long-term source compatibility
 * Incremental changes over destructive ones
 * Well-thought canonical primitives (preferably in normalized functional form) that are joyful to use
+* Industrial quality
 
 (Regarding the long-term compatibility, we reserve a graceful time before August 1, 2019 for unlikely but probable omissions or hiccups. NuGet isolates you from such kind of issues anyway, but we want to realistically frame the expectations)
 
