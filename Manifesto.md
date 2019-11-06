@@ -7,7 +7,7 @@ Project goals:
 * Well-thought canonical primitives (preferably in normalized functional form) that are joyful to use
 * Industrial quality
 
-(Regarding the long-term compatibility, we reserve a graceful time before August 1, 2019 for unlikely but probable omissions or hiccups. NuGet isolates you from such kind of issues anyway, but we want to realistically frame the expectations)
+(Regarding the long-term compatibility, we reserve a graceful time before August 1, 2020 for unlikely but probable omissions or hiccups. NuGet isolates you from such kind of issues anyway, but we want to realistically frame the expectations)
 
 Philosophy:
 * Immediate benefit for all living beings by reducing their everyday pains and hardships
