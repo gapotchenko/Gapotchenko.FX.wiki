@@ -8,5 +8,5 @@ Its exact meaning changed a lot throughout the time, but the whole concept boils
 4. Instead of a tedious fights with basic stuff and boilerplate code, a developer can now _solely_ concentrate on a **value** his application brings
 
 When a developer solely concentrates on a real task at hand,
-he is able to reach a [**state of flow**](https://en.wikipedia.org/wiki/Flow_(psychology)) more easily.
+he is able to reach the [**state of flow**](https://en.wikipedia.org/wiki/Flow_(psychology)) more easily.
 This is the point where thoughts and tools are working simultaneously in sync allowing to deliver a better outcome in less time.
