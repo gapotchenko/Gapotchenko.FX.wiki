@@ -8,7 +8,7 @@ Project goals:
 * Industrial quality
 
 Philosophy:
-* Immediate benefits for all living beings by reducing their everyday pains and hardships
+* Creating immediate benefits for all living beings by reducing their everyday pains and hardships
 * Moving the needle of a progress in positive direction by providing the solid and stable basis for the industry
 
 The last but not least:
