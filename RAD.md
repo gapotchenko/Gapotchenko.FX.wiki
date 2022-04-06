@@ -9,4 +9,4 @@ Its exact meaning changed a lot throughout the time, but the whole concept boils
 
 When developers solely focus on real tasks at hand,
 they are able to reach the [**state of flow**](https://en.wikipedia.org/wiki/Flow_(psychology)) more easily.
-This is the point where thoughts and tools are working simultaneously in sync allowing to deliver a better outcome in less time.
+This is the point where thoughts and tools are working simultaneously in sync allowing to deliver better outcomes in lesser time.
