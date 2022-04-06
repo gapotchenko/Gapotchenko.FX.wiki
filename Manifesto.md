@@ -9,7 +9,7 @@ Project goals:
 
 Philosophy:
 * Creating immediate benefits for all living beings by reducing their everyday pains and hardships
-* Moving the needle of a progress in positive direction by providing the solid and stable basis for the industry
+* Steadily moving the needle of a progress in positive direction by providing the solid and stable basis for the industry
 
 The last but not least:
 * Your feedback, suggestions and contributions are [always welcome](../issues)
