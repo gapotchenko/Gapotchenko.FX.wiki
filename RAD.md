@@ -1,6 +1,6 @@
 RAD is a term formed by an abbreviation of **R**apid **A**pplication **D**evelopment.
 
-Its exact meaning changed a lot throughout the time, but the whole concept boils down to following:
+Its exact meaning changed a lot throughout the time, but the whole concept boils down to the following:
 
 1. A RAD authoring system is supplied with a set of _ready-to-use_ tools
 2. Those RAD tools are then used by a user of the RAD authoring system to **develop** applications
