@@ -12,4 +12,4 @@ Philosophy:
 * Steadily moving the needle of a progress in positive direction by providing the solid and stable basis for the industry
 
 The last but not least:
-* Your feedback, suggestions and contributions are [always welcome](../issues)
+* Your feedback, suggestions and contributions are [welcome](../issues)
